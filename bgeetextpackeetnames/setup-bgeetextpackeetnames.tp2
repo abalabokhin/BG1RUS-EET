@@ -3,7 +3,7 @@ AUTHOR ~Prozh p_zombie paladin84~
 
 VERSION ~v1.14~
 
-BEGIN ~Full Russian text for BG:Enhanced Edition v2.6.6.0 with EET names~
+BEGIN ~Full Russian text for BG:Enhanced Edition v2.7 with EET names~
 
 STRING_SET_RANGE #0 #24631 USING ~bgeetextpackeetnames\tra\bgee.tra~
 STRING_SET_RANGE #24634 #24683 USING ~bgeetextpackeetnames\tra\bgee.tra~
@@ -12,7 +12,7 @@ STRING_SET_RANGE #24729 #32282 USING ~bgeetextpackeetnames\tra\bgee.tra~
 STRING_SET_RANGE #32284 #32313 USING ~bgeetextpackeetnames\tra\bgee.tra~
 STRING_SET_RANGE #32319 #32330 USING ~bgeetextpackeetnames\tra\bgee.tra~
 STRING_SET_RANGE #32332 #32334 USING ~bgeetextpackeetnames\tra\bgee.tra~
-STRING_SET_RANGE #32337 #33236 USING ~bgeetextpackeetnames\tra\bgee.tra~
+STRING_SET_RANGE #32337 #33239 USING ~bgeetextpackeetnames\tra\bgee.tra~
 
 COPY ~bgeetextpackeetnames/L_ru_RU.LUA~   ~override/L_ru_RU.LUA~
 
